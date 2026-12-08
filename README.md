@@ -1,5 +1,7 @@
 # MarketDesk
 
+[![Quality](https://github.com/saadh472/marketdesk-pos/actions/workflows/quality.yml/badge.svg)](https://github.com/saadh472/marketdesk-pos/actions/workflows/quality.yml) ![Java 17](https://img.shields.io/badge/Java-17-orange) ![Spring Boot 3.5](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F) ![React 19](https://img.shields.io/badge/React-19-61DAFB) ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
+
 A full-stack supermarket workspace for inventory, simulated cash checkout, and order fulfillment. A Java API validates every change and saves products, receipts, and stock movements in SQLite. The responsive browser interface runs on the same local server.
 
 **Stack:** Java 17 · Spring Boot · Spring Security · JDBC · SQLite · HTML · CSS · JavaScript
